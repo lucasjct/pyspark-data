@@ -1,0 +1,21 @@
+id,name,age,gender,department,city,salary,years_experience,performance_score,employment_type,satisfaction_level
+1,Alice,29,Female,Engineering,New York,85000,5,92,Full-time,High
+2,Bob,34,Male,Sales,Chicago,62000,8,85,Full-time,Medium
+3,Carol,26,Female,Marketing,Los Angeles,58000,3,88,Full-time,High
+4,David,41,Male,Finance,Houston,97000,15,90,Full-time,High
+5,Eva,31,Female,HR,Miami,61000,7,81,Part-time,Medium
+6,Frank,45,Male,Engineering,Seattle,110000,20,95,Full-time,High
+7,Grace,28,Female,Support,Denver,52000,4,76,Contract,Low
+8,Henry,38,Male,Marketing,Boston,73000,12,84,Full-time,Medium
+9,Irene,24,Female,Sales,Phoenix,49000,2,79,Intern,Medium
+10,Jack,36,Male,Engineering,Austin,98000,10,91,Full-time,High
+11,Karen,30,Female,Finance,Atlanta,69000,6,87,Full-time,High
+12,Liam,27,Male,Support,Dallas,54000,3,74,Contract,Low
+13,Mia,33,Female,HR,Orlando,65000,9,89,Full-time,High
+14,Noah,39,Male,Engineering,San Diego,105000,14,93,Full-time,High
+15,Olivia,25,Female,Marketing,Portland,56000,2,82,Part-time,Medium
+16,Paul,42,Male,Finance,Philadelphia,101000,18,90,Full-time,High
+17,Quinn,29,Non-binary,Support,San Jose,59000,5,80,Full-time,Medium
+18,Rachel,37,Female,Sales,Las Vegas,71000,11,86,Full-time,Medium
+19,Sam,32,Male,Engineering,Charlotte,89000,8,88,Full-time,High
+20,Tina,40,Female,HR,Nashville,76000,16,92,Full-time,High

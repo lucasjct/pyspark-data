@@ -1,0 +1,16 @@
+employee_id,name,age,department,salary,hire_date,email,performance_score
+1,John Smith,29,Engineering,75000,2021-05-10,john.smith@email.com,92
+2,Jane Doe,,Marketing,68000,2022-03-15,jane.doe@email.com,88
+3,Bob Johnson,35,Engineering,80000,2020-07-15,bob.johnson@email.com,95
+4,Mary Williams,42,Sales,72000,2019-11-30,mary.williams@email.com,
+5,,30,IT,65000,2023-01-20,chris.brown@email.com,76
+6,Anna Taylor,31,Human Resources,,2022-08-01,anna.taylor@email.com,90
+7,Michael Davis,28,Marketing,70000,,michael.davis@email.com,85
+8,Emily Wilson,27,Sales,75000,2021-06-15,,91
+9,David Miller,,Engineering,85000,2020-06-12,david.miller@email.com,100
+10,Sarah Moore,33,,69000,2022-04-05,sarah.moore@email.com,88
+11,Tom Anderson,40,Finance,78000,2021-09-18,,87
+12,Lisa Thomas,26,Human Resources,64000,,,82
+13,Robert Jackson,45,Sales,95000,2018-05-22,robert.jackson@email.com,
+14,Maria Garcia,30,Marketing,,2020-10-10,maria.garcia@email.com,89
+15,James Martinez,,Engineering,75000,2021-05-10,james.martinez@email.com,92

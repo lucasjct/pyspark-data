@@ -1,0 +1,6 @@
+user_id,name,email,country,total
+1,John Smith,john@example.com,USA,2
+2,Ana Silva,ana@example.com,Brazil,4
+3,Michael Brown,michael@example.com,Canada,6
+4,Emma Johnson,emma@example.com,UK,8
+5,Carlos Mendes,carlos@example.com,Brazil,10

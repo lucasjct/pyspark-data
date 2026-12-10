@@ -1,0 +1,9 @@
+1 - casa
+2 - carro
+3 - boletos
+4 - aluguel
+5 - supermercado
+7 - feira
+8 - mecanico
+9 - farmacia
+10 - convenio

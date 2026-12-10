@@ -1,0 +1,6 @@
+order_id,user_id,product,quantity,total
+101,1,Laptop,1,1200.00
+102,2,Keyboard,2,150.00
+103,2,Mouse,1,45.00
+104,3,Monitor,1,300.00
+105,6,Headphones,1,80.00

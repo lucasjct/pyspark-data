@@ -1,0 +1,5 @@
+{"id":1,"name":"Alice","age":30,"department":"Engineering","salary":85000,"active":true}
+{"id":2,"name":"Bob","age":42,"department":"Sales","salary":72000,"active":true}
+{"id":3,"name":"Carol","age":28,"department":"HR","salary":68000,"active":false}
+{"id":4,"name":"David","age":35,"department":"Marketing","salary":79000,"active":true}
+{"id":5,"name":"Emma","age":26,"department":"Finance","salary":73000,"active":false}

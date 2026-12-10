@@ -1,0 +1,6 @@
+order_id,customer_id,product,amount
+101,1,Laptop,1200
+102,2,Keyboard,80
+103,1,Mouse,25
+104,3,Monitor,300
+105,6,Headphones,150

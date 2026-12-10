@@ -1,0 +1,11 @@
+id,first_name,last_name,email,age,city,country,signup_date,is_active
+1,John,Doe,john.doe@example.com,32,New York,USA,2024-01-15,true
+2,Jane,Smith,jane.smith@example.com,28,London,UK,2024-02-03,true
+3,Carlos,Silva,carlos.silva@example.com,41,São Paulo,Brazil,2024-02-20,false
+4,Emily,Johnson,emily.johnson@example.com,35,Toronto,Canada,2024-03-11,true
+5,Akira,Tanaka,akira.tanaka@example.com,29,Tokyo,Japan,2024-04-05,true
+6,Sofia,Garcia,sofia.garcia@example.com,26,Madrid,Spain,2024-05-18,false
+7,Ahmed,Hassan,ahmed.hassan@example.com,38,Cairo,Egypt,2024-06-22,true
+8,Li,Wei,li.wei@example.com,31,Shanghai,China,2024-07-09,true
+9,Olivia,Brown,olivia.brown@example.com,45,Sydney,Australia,2024-08-14,false
+10,Lucas,Teixeira,lucas.teixeira@example.com,36,Campinas,Brazil,2024-09-01,true
